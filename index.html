@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Art Gallery - Home</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@300;400&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #f8f9fa;
+        }
+        .navbar-brand, .nav-link {
+            font-family: 'Playfair Display', serif;
+        }
+        .hero-section {
+            background: url('https://placehold.co/1920x800/212529/FFFFFF?text=Art+Inspires') no-repeat center center;
+            background-size: cover;
+            color: white;
+            padding: 150px 0;
+            text-align: center;
+            animation: fadeIn 2s ease-in-out;
+        }
+        .hero-section h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 4rem;
+            font-weight: 700;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            color: #343a40;
+            margin-bottom: 40px;
+        }
+        .art-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: none;
+            border-radius: 15px;
+            overflow: hidden;
+        }
+        .art-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        }
+        .art-card img {
+            height: 280px;
+            object-fit: cover;
+        }
+        .btn-primary {
+            background-color: #343a40;
+            border-color: #343a40;
+            transition: background-color 0.3s;
+        }
+        .btn-primary:hover {
+            background-color: #495057;
+            border-color: #495057;
+        }
+        footer {
+            background-color: #343a40;
+            color: white;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Art Gallery</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="gallery.html">Gallery</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="login.html">Login</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="signup.html">Sign Up</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero-section">
+        <div class="container">
+            <h1 class="display-3">Discover the World of Art</h1>
+            <p class="lead">Explore curated collections from renowned and emerging artists.</p>
+            <a href="gallery.html" class="btn btn-primary btn-lg mt-3">Explore Gallery</a>
+        </div>
+    </header>
+
+    <!-- Featured Art Section -->
+    <main class="container my-5">
+        <h2 class="text-center section-title">Featured Masterpieces</h2>
+        <div class="row g-4">
+            <!-- Art Piece 1 -->
+            <div class="col-md-4">
+                <div class="card art-card">
+                    <img src="https://placehold.co/600x400/A52A2A/FFFFFF?text=The+Red+Vineyard" class="card-img-top" alt="The Red Vineyard">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">The Red Vineyard</h5>
+                        <p class="card-text">Vincent van Gogh</p>
+                        <a href="art-piece-1.html" class="btn btn-outline-dark">View Details</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Art Piece 2 -->
+            <div class="col-md-4">
+                <div class="card art-card">
+                    <img src="https://placehold.co/600x400/4682B4/FFFFFF?text=The+Starry+Night" class="card-img-top" alt="The Starry Night">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">The Starry Night</h5>
+                        <p class="card-text">Vincent van Gogh</p>
+                        <a href="art-piece-2.html" class="btn btn-outline-dark">View Details</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Art Piece 3 -->
+            <div class="col-md-4">
+                <div class="card art-card">
+                    <img src="https://placehold.co/600x400/D2B48C/000000?text=Mona+Lisa" class="card-img-top" alt="Mona Lisa">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Mona Lisa</h5>
+                        <p class="card-text">Leonardo da Vinci</p>
+                        <a href="art-piece-3.html" class="btn btn-outline-dark">View Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="py-4 mt-5">
+        <div class="container text-center">
+            <p>&copy; 2025 Art Gallery. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
